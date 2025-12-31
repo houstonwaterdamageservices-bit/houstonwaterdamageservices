@@ -1,0 +1,149 @@
+# Houston Water Damage Services - Updated Brand Color Palette
+
+## Official Brand Colors (From Logo)
+
+### 🔵 Primary Blues (Main Brand Colors)
+
+**Deep Navy Blue**
+- Hex: #021B53
+- RGB: rgb(2, 27, 83)
+- Usage: Text, skyline, dark accents, headings
+
+**Royal / Electric Blue**
+- Hex: #098DE3
+- RGB: rgb(9, 141, 227)
+- Usage: Main water drop, wave highlights, banners, primary buttons, links
+
+**Medium Blue**
+- Hex: #064393
+- RGB: rgb(6, 67, 147)
+- Usage: Gradients, secondary waves, shadows, hover states
+
+**Dark Midnight Blue**
+- Hex: #020B30
+- RGB: rgb(2, 11, 48)
+- Usage: Very dark outlines, depth areas, footer background
+
+**Accent Blue (NEW)**
+- Hex: #2596be
+- RGB: rgb(37, 150, 190)
+- Usage: Call-to-action buttons, emergency CTAs, highlights, accent elements
+
+### ⚪ Supporting / Neutral Colors
+
+**Off-White / Light Gray**
+- Hex: #F6F7F7
+- RGB: rgb(246, 247, 247)
+- Usage: Background & highlights, section backgrounds
+
+**Soft Steel Blue**
+- Hex: #83A2C5
+- RGB: rgb(131, 162, 197)
+- Usage: Subtle gradients, reflections, borders
+
+---
+
+## ✅ Recommended Brand Palette (Primary Usage)
+
+For consistent, professional branding across the website:
+
+1. **Primary Color**: #098DE3 (Royal Blue)
+   - Main CTAs, links, primary buttons
+   
+2. **Dark Accent**: #021B53 (Deep Navy)
+   - Headings, important text, navigation
+   
+3. **Secondary**: #064393 (Medium Blue)
+   - Secondary buttons, hover states, accents
+   
+4. **Accent**: #2596be (Accent Blue)
+   - Emergency CTAs, call buttons, urgent actions
+   
+5. **Background**: #F6F7F7 (Off-White)
+   - Page backgrounds, cards, sections
+
+---
+
+## Tailwind CSS Configuration
+
+```javascript
+colors: {
+  primary: {
+    50: '#e6f4fd',
+    100: '#cce9fb',
+    200: '#99d3f7',
+    300: '#66bdf3',
+    400: '#33a7ef',
+    500: '#098DE3',  // Main Royal Blue
+    600: '#0771b6',
+    700: '#055589',
+    800: '#04385c',
+    900: '#021B53',  // Deep Navy
+  },
+  secondary: {
+    500: '#064393',  // Medium Blue
+  },
+  accent: {
+    500: '#2596be',  // Accent Blue (replaces red)
+  },
+  dark: {
+    900: '#020B30',  // Dark Midnight
+  },
+  neutral: {
+    50: '#F6F7F7',   // Off-White
+    400: '#83A2C5',  // Soft Steel Blue
+  },
+}
+```
+
+---
+
+## Color Usage Guidelines
+
+### Headers & Navigation
+- Background: White with shadow
+- Logo: Full color
+- Text Links: #021B53 (Deep Navy)
+- Hover: #098DE3 (Royal Blue)
+- Active/Current: #064393 (Medium Blue)
+
+### Buttons
+- Primary CTA: #098DE3 (Royal Blue) background, white text
+- Emergency/Call CTA: #2596be (Accent Blue) background, white text
+- Secondary CTA: #064393 (Medium Blue) background, white text
+- Outline Buttons: #098DE3 border, #098DE3 text
+
+### Text
+- Headings (H1-H3): #021B53 (Deep Navy)
+- Body Text: #1f2937 (Tailwind gray-800) or #021B53 for emphasis
+- Muted Text: #6b7280 (Tailwind gray-500)
+
+### Backgrounds
+- Main Background: #F6F7F7 (Off-White)
+- Card/Section Background: White (#ffffff)
+- Alternate Sections: #F6F7F7
+- Footer: #020B30 (Dark Midnight)
+
+### Accents & Highlights
+- Emergency CTAs: #2596be (Accent Blue)
+- Borders: #83A2C5 (Soft Steel Blue)
+- Shadows: rgba(2, 27, 83, 0.1) - Deep Navy with opacity
+- Gradients: #098DE3 to #064393
+- Icons: #098DE3 (Royal Blue)
+
+---
+
+## Updated Color Scheme (2025)
+
+**Removed**: Red accent (#ef4444) - replaced with professional blue
+**Added**: Accent Blue (#2596be) - for CTAs and emergency elements
+
+This creates a cohesive, professional blue color scheme that matches your logo perfectly!
+
+---
+
+## File Location
+This color palette is saved at:
+`d:/Projetcs/houstonwaterdamageservices/brand-colors.txt`
+
+Last Updated: December 31, 2025 (Color scheme updated to #2596be)
