@@ -7,19 +7,20 @@ import HowItWorks from "@/components/home/HowItWorks";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import ServiceAreas from "@/components/home/ServiceAreas";
 import Reviews from "@/components/home/Reviews";
-import InsuranceHelp from "@/components/home/InsuranceHelp";
 import FAQ from "@/components/home/FAQ";
 import EstimateForm from "@/components/home/EstimateForm";
+import ContactWedge from "@/components/home/ContactWedge";
+
 import Footer from "@/components/home/Footer";
 import MobileStickyBar from "@/components/home/MobileStickyBar";
 
 export const metadata: Metadata = {
-    title: "Houston Water Damage Services | 24/7 Emergency Water Damage Help",
+    title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
     description:
         "Professional Houston water damage services available 24/7. Fast response for cleanup, repair & remediation. Licensed & insured. Call now.",
 
     openGraph: {
-        title: "Houston Water Damage Services | 24/7 Emergency Water Damage Help",
+        title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
         description:
             "Professional Houston water damage services available 24/7. Fast emergency response for cleanup, repair & remediation. Licensed & insured. Call now.",
         type: "website",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Houston Water Damage Services | 24/7 Emergency Water Damage Help",
+        title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
         description:
             "Professional Houston water damage services available 24/7. Fast response for cleanup, repair & remediation.",
     },
@@ -141,6 +142,8 @@ export default function Home() {
 
     return (
         <>
+            <ContactWedge />
+            {/* JSON-LD Schema */}
             {/* JSON-LD Schema */}
             <script
                 type="application/ld+json"
@@ -159,9 +162,11 @@ export default function Home() {
                 <WhyChooseUs />
                 <ServiceAreas />
                 <Reviews />
-                <InsuranceHelp />
+
                 <FAQ />
                 <EstimateForm />
+
+
             </main>
 
             {/* Footer */}

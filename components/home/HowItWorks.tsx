@@ -1,113 +1,124 @@
+"use client";
+
 import { FiPhone, FiSearch, FiDroplet, FiCheckCircle } from "react-icons/fi";
 
 export default function HowItWorks() {
     const steps = [
         {
             number: "1",
-            icon: <FiPhone className="text-5xl text-primary-600" />,
+            icon: FiPhone,
             title: "Call & Dispatch",
-            description: "Contact us for emergency restoration Houston services and we'll dispatch a certified technician to your location immediately—typically within 60 minutes.",
+            description: "Contact us 24/7. We dispatch a certified technician to your location within 60 minutes.",
         },
         {
             number: "2",
-            icon: <FiSearch className="text-5xl text-primary-600" />,
-            title: "Inspection & Moisture Mapping",
-            description: "Our team conducts a thorough inspection using advanced moisture detection equipment to identify all affected areas and create a detailed restoration plan.",
+            icon: FiSearch,
+            title: "Inspection",
+            description: "Thorough assessment using advanced moisture detection to map all affected areas.",
         },
         {
             number: "3",
-            icon: <FiDroplet className="text-5xl text-primary-600" />,
-            title: "Water Removal & Drying",
-            description: "We extract standing water and begin the Houston water damage recovery process with industrial dehumidifiers and air movers to prevent secondary damage.",
+            icon: FiDroplet,
+            title: "Water Removal",
+            description: "Industrial extraction and dehumidification to completely dry your property.",
         },
         {
             number: "4",
-            icon: <FiCheckCircle className="text-5xl text-primary-600" />,
-            title: "Repair & Final Walk-Through",
-            description: "After complete drying, we repair and restore damaged materials, then conduct a final inspection to ensure your property is fully restored.",
+            icon: FiCheckCircle,
+            title: "Restoration",
+            description: "Full repairs and final walk-through to ensure your home is better than before.",
         },
     ];
 
     return (
-        <section className="py-16 sm:py-20 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-12">
-                    <h2 className="text-3xl sm:text-4xl font-bold text-primary-900 mb-4">
-                        How Our Houston Water Damage Process Works
+        <section className="py-20 sm:py-24 bg-white relative overflow-hidden">
+            {/* Background Decoration */}
+            <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+                <div className="absolute top-10 left-10 w-64 h-64 bg-primary-50 rounded-full blur-3xl opacity-60"></div>
+                <div className="absolute bottom-10 right-10 w-96 h-96 bg-accent-50 rounded-full blur-3xl opacity-60"></div>
+            </div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div className="text-center mb-20">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Restoration Process
                     </h2>
-                    <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                        Our proven 4-step process ensures fast, thorough restoration with minimal disruption to your life.
+                    <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                        A seamless, transparent 4-step process designed to get your life back to normal as quickly as possible.
                     </p>
                 </div>
 
-                {/* Process Steps - Cleaner Design */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-                    {steps.map((step, index) => (
-                        <div key={index} className="relative group">
-                            {/* Card */}
-                            <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 h-full hover:shadow-lg transition-all duration-300 hover:border-primary-300">
-                                {/* Number Badge */}
-                                <div className="absolute -top-3 -left-3 w-10 h-10 bg-primary-600 text-white rounded-full flex items-center justify-center font-bold text-lg shadow-md">
-                                    {step.number}
-                                </div>
+                {/* Timeline Process */}
+                <div className="relative mb-24">
+                    {/* Desktop Connector Line */}
+                    <div className="hidden lg:block absolute top-[60px] left-0 w-full h-[2px] border-t-2 border-dashed border-gray-200 z-0"></div>
 
-                                {/* Icon */}
-                                <div className="mb-4 mt-2">{step.icon}</div>
-
-                                {/* Title */}
-                                <h3 className="text-lg font-bold text-primary-900 mb-3">
-                                    {step.title}
-                                </h3>
-
-                                {/* Description */}
-                                <p className="text-gray-600 text-sm leading-relaxed">
-                                    {step.description}
-                                </p>
-
-                                {/* Arrow connector - only show on desktop between cards */}
-                                {index < steps.length - 1 && (
-                                    <div className="hidden lg:block absolute top-12 -right-3 text-primary-300">
-                                        <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
-                                            <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
-                                        </svg>
-                                    </div>
+                    <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 lg:gap-8">
+                        {steps.map((step, index) => (
+                            <div key={index} className="relative z-10 group">
+                                {/* Mobile Vertical Connector (Only between items) */}
+                                {index !== steps.length - 1 && (
+                                    <div className="lg:hidden absolute left-[60px] top-[100px] bottom-[-48px] w-[2px] border-l-2 border-dashed border-gray-200"></div>
                                 )}
+
+                                <div className="flex flex-row lg:flex-col items-center lg:text-center gap-6 lg:gap-8">
+                                    {/* Icon Container */}
+                                    <div className="relative flex-shrink-0">
+                                        {/* Outer Ring Pulse */}
+                                        <div className="absolute inset-0 bg-primary-100 rounded-full animate-ping opacity-20 group-hover:opacity-40"></div>
+
+                                        {/* Main Circle */}
+                                        <div className="relative w-24 h-24 lg:w-32 lg:h-32 bg-white rounded-full border-4 border-primary-50 shadow-lg group-hover:border-accent-200 group-hover:shadow-xl transition-all duration-300 flex items-center justify-center">
+                                            <step.icon className="text-3xl lg:text-4xl text-primary-600 group-hover:text-accent-500 transition-colors duration-300" />
+
+                                            {/* Number Badge */}
+                                            <div className="absolute -top-2 -right-2 lg:top-0 lg:right-0 w-8 h-8 lg:w-10 lg:h-10 bg-primary-900 text-white rounded-full flex items-center justify-center font-bold text-sm lg:text-base border-2 border-white">
+                                                {step.number}
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    {/* Content */}
+                                    <div className="flex-1">
+                                        <h3 className="text-xl lg:text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-700 transition-colors duration-300">
+                                            {step.title}
+                                        </h3>
+                                        <p className="text-gray-600 leading-relaxed text-base lg:text-sm xl:text-base">
+                                            {step.description}
+                                        </p>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                    ))}
+                        ))}
+                    </div>
                 </div>
 
-                {/* What to Do First Checklist */}
-                <div className="bg-primary-50 border-l-4 border-primary-600 p-8 rounded-lg">
-                    <h3 className="text-2xl font-bold text-primary-900 mb-4">
-                        What to Do First When You Discover Water Damage
-                    </h3>
-                    <ul className="space-y-3">
-                        <li className="flex items-start">
-                            <FiCheckCircle className="text-primary-600 mt-1 mr-3 flex-shrink-0" />
-                            <span className="text-gray-700">
-                                <strong>Turn off the water source</strong> if possible to prevent additional flooding
-                            </span>
-                        </li>
-                        <li className="flex items-start">
-                            <FiCheckCircle className="text-primary-600 mt-1 mr-3 flex-shrink-0" />
-                            <span className="text-gray-700">
-                                <strong>Ensure safety first</strong> — avoid electrical hazards and contaminated water
-                            </span>
-                        </li>
-                        <li className="flex items-start">
-                            <FiCheckCircle className="text-primary-600 mt-1 mr-3 flex-shrink-0" />
-                            <span className="text-gray-700">
-                                <strong>Take photos and videos</strong> for insurance documentation
-                            </span>
-                        </li>
-                        <li className="flex items-start">
-                            <FiCheckCircle className="text-primary-600 mt-1 mr-3 flex-shrink-0" />
-                            <span className="text-gray-700">
-                                <strong>Call us immediately</strong> at (713) 555-0199 for 24/7 emergency response
-                            </span>
-                        </li>
-                    </ul>
+                {/* What to Do First Checklist (Styled as a "Pro Tip" Box) */}
+                <div className="max-w-4xl mx-auto bg-primary-900 border border-primary-800 p-8 sm:p-10 rounded-3xl shadow-xl relative overflow-hidden">
+                    <div className="absolute top-0 right-0 p-4 opacity-10">
+                        <FiCheckCircle className="text-9xl text-white" />
+                    </div>
+
+                    <div className="relative z-10">
+                        <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                            <span className="w-2 h-8 bg-accent-500 rounded-full"></span>
+                            Immediate Actions to Take
+                        </h3>
+                        <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
+                            {[
+                                "Turn off the water source immediately.",
+                                "Ensure electrical safety / turn off power.",
+                                "Move valuables to a dry, safe area.",
+                                "Take photos for insurance documentation.",
+                                "Call our 24/7 team at (713) 555-0199."
+                            ].map((item, idx) => (
+                                <div key={idx} className="flex items-start gap-3">
+                                    <FiCheckCircle className="text-accent-400 mt-1 flex-shrink-0" />
+                                    <span className="text-primary-50 font-medium">{item}</span>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
