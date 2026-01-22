@@ -106,7 +106,7 @@ export default function ContactWedge() {
                                 </div>
                                 <div className="leading-tight">
                                     <p className="text-[9px] font-bold uppercase text-blue-200 tracking-wider">Emergency Line</p>
-                                    <p className="text-white font-bold text-base">(713) 555-0199</p>
+                                    <p className="text-white font-bold text-base">+1 (305) 399-8248</p>
                                 </div>
                             </div>
 
@@ -138,7 +138,7 @@ export default function ContactWedge() {
                                             value={formData.phone}
                                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                             className="w-full bg-slate-900/60 border border-blue-500/30 rounded-lg py-2.5 pl-9 pr-3 text-sm text-white placeholder-blue-300/30 focus:border-blue-400 focus:ring-1 focus:ring-blue-500/50 focus:outline-none transition-all hover:bg-slate-900/80"
-                                            placeholder="(713) 555-0100"
+                                            placeholder="+1 (305) 399-8248"
                                         />
                                     </div>
                                 </div>

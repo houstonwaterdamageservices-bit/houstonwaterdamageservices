@@ -5,6 +5,7 @@ import { FiCheckCircle, FiShield, FiUsers, FiAward, FiClock, FiHeart } from "rea
 import Image from "next/image";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/about" },
     title: "About Us | Houston Water Damage Services",
     description: "Learn about Houston Water Damage Services - your trusted local restoration company. Licensed, insured, and dedicated to serving Houston with 24/7 emergency response.",
     keywords: ["Houston restoration company", "water damage experts Houston", "local restoration services"],
@@ -170,10 +171,10 @@ export default function AboutPage() {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
-                            href="tel:7135550199"
+                            href="tel:13053998248"
                             className="inline-flex items-center justify-center bg-accent-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-700 transition-all shadow-lg"
                         >
-                            Call (713) 555-0199
+                            Call +1 (305) 399-8248
                         </a>
                         <a
                             href="/contact"

@@ -3,6 +3,7 @@ import Header from "@/components/home/Header";
 import Footer from "@/components/home/Footer";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/terms" },
     title: "Terms of Service | Houston Water Damage Services",
     description: "Terms of Service for Houston Water Damage Services. Please read these terms carefully before using our services.",
 };
@@ -62,7 +63,7 @@ export default function TermsPage() {
                             </p>
                             <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
                                 <p className="font-bold text-slate-900">Houston Water Damage Services</p>
-                                <p>Phone: (713) 555-0199</p>
+                                <p>Phone: +1 (305) 399-8248</p>
                                 <p>Email: help@houstonwaterdamgeservices.com</p>
                             </div>
                         </section>

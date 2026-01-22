@@ -43,6 +43,7 @@ export default function ServiceReviews({ reviews }: ServiceReviewsProps) {
                             {/* Reviewer Info */}
                             <div className="border-t border-gray-300 pt-4">
                                 <p className="font-bold text-primary-900">{review.name}</p>
+
                                 <p className="text-sm text-gray-600">{review.location}</p>
                             </div>
                         </div>

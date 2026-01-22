@@ -7,44 +7,44 @@ import { FiClock, FiDroplet, FiZap, FiAlertTriangle, FiTrash2, FiCloud, FiArrowR
 export default function ServicesGrid() {
     const services = [
         {
-            title: "Emergency Restoration (24/7)",
+            title: "Residential & Emergency Extraction",
             description: "Immediate response for urgent water damage emergencies any time, day or night.",
-            link: "/emergency-restoration-houston",
+            link: "/residential-water-damage-restoration-houston",
             image: "/images/services/emergency-restoration.png",
             icon: FiClock,
         },
         {
-            title: "Water Damage Restoration",
+            title: "Commercial Water Damage",
             description: "Complete Houston water damage remediation from extraction to full restoration.",
-            link: "/water-damage-restoration-houston-tx",
-            image: "/images/services/water-damage.png",
+            link: "/commercial-water-damage-restoration-houston",
+            image: "/images/services/commercial_water_damage.png",
             icon: FiDroplet,
         },
         {
-            title: "Fire & Water Damage",
+            title: "Fire & Water Restoration",
             description: "Expert fire damage restoration Houston services for smoke, soot, and water damage.",
-            link: "/fire-damage-restoration-houston",
+            link: "/fire-water-damage-restoration-houston",
             image: "/images/services/fire-damage.png",
             icon: FiZap,
         },
         {
-            title: "Mold Removal",
+            title: "Mold Remediation & Removal",
             description: "Professional mold removal Houston services with thorough inspection and remediation.",
-            link: "/mold-removal-houston",
+            link: "/mold-remediation-removal-houston",
             image: "/images/services/mold-removal.png",
             icon: FiAlertTriangle,
         },
         {
-            title: "Sewage Cleanup",
+            title: "Sewage Backup Cleanup",
             description: "Safe sewage cleanup Houston with proper sanitation and biohazard handling.",
-            link: "/sewage-cleanup-houston",
+            link: "/sewage-backup-cleanup-houston",
             image: "/images/services/sewage-cleanup.png",
             icon: FiTrash2,
         },
         {
-            title: "Storm Damage Restoration",
+            title: "Storm & Flood Restoration",
             description: "Comprehensive storm damage restoration Houston for flooding and weather-related issues.",
-            link: "/storm-damage-restoration-houston",
+            link: "/storm-flood-damage-repair-houston",
             image: "/images/services/storm-damage.png",
             icon: FiCloud,
         },
@@ -55,7 +55,7 @@ export default function ServicesGrid() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-                        Expert Protection & Restoration
+                        Our Houston Water Damage Restoration Services
                     </h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                         We provide comprehensive restoration services backed by industry-leading expertise and advanced technology.

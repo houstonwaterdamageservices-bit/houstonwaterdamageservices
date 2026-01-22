@@ -80,7 +80,7 @@ All keywords are naturally integrated throughout the content per SEO best practi
 
 ## Contact Information (Placeholder)
 
-- **Phone**: (713) 555-0199
+- **Phone**: +1 (305) 399-8248
 - **Email**: help@houstonwaterdamgeservices.com
 - **Service Area**: Houston, TX and surrounding areas
 

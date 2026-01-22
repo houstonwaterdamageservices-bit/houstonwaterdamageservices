@@ -13,20 +13,20 @@ export default function HowItWorks() {
         {
             number: "2",
             icon: FiSearch,
-            title: "Inspection",
-            description: "Thorough assessment using advanced moisture detection to map all affected areas.",
+            title: "Free Inspection & Assessment",
+            description: "We use thermal imaging and advanced moisture detection to map hidden water and provide a free estimate.",
         },
         {
             number: "3",
             icon: FiDroplet,
-            title: "Water Removal",
-            description: "Industrial extraction and dehumidification to completely dry your property.",
+            title: "Water Extraction & Drying",
+            description: "Rapid removal of standing water followed by industrial-grade dehumidification to prevent mold growth.",
         },
         {
             number: "4",
             icon: FiCheckCircle,
-            title: "Restoration",
-            description: "Full repairs and final walk-through to ensure your home is better than before.",
+            title: "Repairs & Reconstruction",
+            description: "From drywall replacement to flooring, we return your property to its pre-loss condition and handle your insurance.",
         },
     ];
 
@@ -41,7 +41,7 @@ export default function HowItWorks() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div className="text-center mb-20">
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-                        Restoration Process
+                        Water Damage Restoration Process
                     </h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                         A seamless, transparent 4-step process designed to get your life back to normal as quickly as possible.
@@ -93,33 +93,7 @@ export default function HowItWorks() {
                     </div>
                 </div>
 
-                {/* What to Do First Checklist (Styled as a "Pro Tip" Box) */}
-                <div className="max-w-4xl mx-auto bg-primary-900 border border-primary-800 p-8 sm:p-10 rounded-3xl shadow-xl relative overflow-hidden">
-                    <div className="absolute top-0 right-0 p-4 opacity-10">
-                        <FiCheckCircle className="text-9xl text-white" />
-                    </div>
 
-                    <div className="relative z-10">
-                        <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
-                            <span className="w-2 h-8 bg-accent-500 rounded-full"></span>
-                            Immediate Actions to Take
-                        </h3>
-                        <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
-                            {[
-                                "Turn off the water source immediately.",
-                                "Ensure electrical safety / turn off power.",
-                                "Move valuables to a dry, safe area.",
-                                "Take photos for insurance documentation.",
-                                "Call our 24/7 team at (713) 555-0199."
-                            ].map((item, idx) => (
-                                <div key={idx} className="flex items-start gap-3">
-                                    <FiCheckCircle className="text-accent-400 mt-1 flex-shrink-0" />
-                                    <span className="text-primary-50 font-medium">{item}</span>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
     );

@@ -25,8 +25,8 @@ export default function ServiceAreasList() {
                     <h2 className="text-3xl sm:text-4xl font-bold text-primary-900 mb-4">
                         Serving Houston & Surrounding Areas
                     </h2>
-                    <p className="text-xl text-gray-600">
-                        Fast, professional service throughout the greater Houston area
+                    <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+                        We&apos;re proud to serve Houston and the surrounding communities with rapid response times.
                     </p>
                 </div>
 

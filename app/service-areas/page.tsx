@@ -4,6 +4,7 @@ import Footer from "@/components/home/Footer";
 import { FiMapPin, FiCheckCircle } from "react-icons/fi";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/service-areas" },
     title: "Service Areas | Houston Water Damage Services",
     description: "We serve Houston and surrounding areas including Katy, Sugar Land, Pearland, Cypress, Spring, The Woodlands, and more. 24/7 emergency restoration services.",
     keywords: ["Houston service areas", "water damage Houston areas", "restoration services Houston"],
@@ -14,73 +15,73 @@ export default function ServiceAreasPage() {
         {
             name: "Houston",
             neighborhoods: [
-                "Downtown Houston",
-                "Midtown",
-                "Uptown/Galleria",
-                "The Heights",
-                "Montrose",
-                "River Oaks",
-                "Memorial",
-                "West University",
-                "Bellaire",
-                "Meyerland",
-                "Medical Center",
-                "Greenway Plaza",
-                "Energy Corridor",
-                "Greater Heights",
-                "Oak Forest",
-                "Garden Oaks",
+                { name: "Downtown Houston", href: "/service-areas/downtown-houston" },
+                { name: "Midtown", href: "#" },
+                { name: "Uptown/Galleria", href: "/service-areas/galleria" },
+                { name: "The Heights", href: "/service-areas/the-heights" },
+                { name: "Montrose", href: "/service-areas/montrose" },
+                { name: "River Oaks", href: "/service-areas/river-oaks" },
+                { name: "Memorial", href: "/service-areas/memorial" },
+                { name: "West University", href: "/service-areas/west-university" },
+                { name: "Bellaire", href: "/service-areas/bellaire" },
+                { name: "Meyerland", href: "/service-areas/meyerland" },
+                { name: "Medical Center", href: "#" },
+                { name: "Greenway Plaza", href: "#" },
+                { name: "Energy Corridor", href: "/service-areas/katy-restoration" },
+                { name: "Greater Heights", href: "/service-areas/the-heights" },
+                { name: "Oak Forest", href: "#" },
+                { name: "Garden Oaks", href: "#" },
             ]
         },
         {
             name: "West Houston",
             neighborhoods: [
-                "Katy",
-                "Cinco Ranch",
-                "Fulshear",
-                "Richmond",
-                "Rosenberg",
-                "Alief",
-                "Westchase",
-                "Spring Branch",
+                { name: "Katy", href: "/service-areas/katy-restoration" },
+                { name: "Cinco Ranch", href: "/service-areas/katy-restoration" },
+                { name: "Fulshear", href: "#" },
+                { name: "Richmond", href: "/service-areas/richmond" },
+                { name: "Rosenberg", href: "#" },
+                { name: "Alief", href: "#" },
+                { name: "Westchase", href: "#" },
+                { name: "Spring Branch", href: "#" },
             ]
         },
         {
             name: "South Houston",
             neighborhoods: [
-                "Sugar Land",
-                "Missouri City",
-                "Pearland",
-                "Friendswood",
-                "League City",
-                "Manvel",
-                "Alvin",
-                "Stafford",
+                { name: "Sugar Land", href: "/service-areas/sugar-land" },
+                { name: "Missouri City", href: "/service-areas/missouri-city" },
+                { name: "Pearland", href: "/service-areas/pearland" },
+                { name: "Friendswood", href: "#" },
+                { name: "League City", href: "/service-areas/league-city" },
+                { name: "Manvel", href: "#" },
+                { name: "Alvin", href: "#" },
+                { name: "Stafford", href: "#" },
             ]
         },
         {
             name: "East Houston",
             neighborhoods: [
-                "Pasadena",
-                "Deer Park",
-                "La Porte",
-                "Baytown",
-                "Channelview",
-                "Galena Park",
-                "Jacinto City",
+                { name: "Pasadena", href: "/service-areas/pasadena" },
+                { name: "Deer Park", href: "#" },
+                { name: "La Porte", href: "#" },
+                { name: "Baytown", href: "/service-areas/baytown" },
+                { name: "Channelview", href: "#" },
+                { name: "Galena Park", href: "#" },
+                { name: "Jacinto City", href: "#" },
             ]
         },
         {
             name: "North Houston",
             neighborhoods: [
-                "Spring",
-                "The Woodlands",
-                "Tomball",
-                "Cypress",
-                "Klein",
-                "Humble",
-                "Kingwood",
-                "Atascocita",
+                { name: "Spring", href: "/service-areas/spring" },
+                { name: "The Woodlands", href: "/service-areas/the-woodlands" },
+                { name: "Tomball", href: "/service-areas/tomball" },
+                { name: "Cypress", href: "/service-areas/cypress" },
+                { name: "Klein", href: "#" },
+                { name: "Humble", href: "/service-areas/humble" },
+                { name: "Kingwood", href: "/service-areas/kingwood" },
+                { name: "Atascocita", href: "#" },
             ]
         },
     ];
@@ -131,7 +132,13 @@ export default function ServiceAreasPage() {
                                     {area.neighborhoods.map((neighborhood, nIndex) => (
                                         <li key={nIndex} className="flex items-start text-gray-700">
                                             <FiCheckCircle className="text-primary-600 mt-1 mr-2 flex-shrink-0" />
-                                            <span>{neighborhood}</span>
+                                            {neighborhood.href !== "#" ? (
+                                                <a href={neighborhood.href} className="hover:text-primary-600 hover:underline transition-colors">
+                                                    {neighborhood.name}
+                                                </a>
+                                            ) : (
+                                                <span>{neighborhood.name}</span>
+                                            )}
                                         </li>
                                     ))}
                                 </ul>
@@ -149,10 +156,10 @@ export default function ServiceAreasPage() {
                             If you don't see your city or neighborhood listed, please call us - we likely serve your area!
                         </p>
                         <a
-                            href="tel:7135550199"
+                            href="tel:13053998248"
                             className="inline-block bg-primary-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-primary-700 transition-colors shadow-md"
                         >
-                            Call (713) 555-0199
+                            Call +1 (305) 399-8248
                         </a>
                     </div>
                 </div>
@@ -240,10 +247,10 @@ export default function ServiceAreasPage() {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
-                            href="tel:7135550199"
+                            href="tel:13053998248"
                             className="inline-flex items-center justify-center bg-accent-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-700 transition-all shadow-lg"
                         >
-                            Call (713) 555-0199
+                            Call +1 (305) 399-8248
                         </a>
                         <a
                             href="/contact"

@@ -3,6 +3,7 @@ import Header from "@/components/home/Header";
 import Footer from "@/components/home/Footer";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/privacy" },
     title: "Privacy Policy | Houston Water Damage Services",
     description: "Privacy Policy for Houston Water Damage Services. Learn how we collect, use, and protect your personal information.",
 };
@@ -75,7 +76,7 @@ export default function PrivacyPage() {
                             <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
                                 <p className="font-bold text-slate-900">Houston Water Damage Services</p>
                                 <p>Houston, TX</p>
-                                <p>Phone: (713) 555-0199</p>
+                                <p>Phone: +1 (305) 399-8248</p>
                                 <p>Email: help@houstonwaterdamgeservices.com</p>
                             </div>
                         </section>

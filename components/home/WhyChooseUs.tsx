@@ -7,42 +7,42 @@ export default function WhyChooseUs() {
     const benefits = [
         {
             icon: FiClock,
-            title: "24/7 Rapid Response",
-            description: "We're available around the clock for emergency water damage situations with fast dispatch times.",
+            title: "24/7 Emergency Response",
+            description: "We are on standby 24/7 and guarantee a 60-minute arrival time to stop leaks and extract water immediately.",
             glow: "shadow-blue-500/20",
             iconColor: "text-blue-400"
         },
         {
             icon: FiTool,
-            title: "Professional Equipment",
-            description: "Industrial-grade water extractors, dehumidifiers, and moisture detection technology.",
+            title: "Industrial-Grade Equipment",
+            description: "We use thermal imaging cameras and industrial-grade dehumidifiers to detect hidden moisture and prevent mold.",
             glow: "shadow-cyan-500/20",
             iconColor: "text-cyan-400"
         },
         {
             icon: FiFileText,
-            title: "Clear Documentation",
-            description: "Detailed reports, photos, and moisture readings for insurance claims and your records.",
+            title: "Insurance Claim Assistance",
+            description: "We document all damage with photos and moisture logs, working directly with your insurance to speed up your claim.",
             glow: "shadow-indigo-500/20",
             iconColor: "text-indigo-400"
         },
         {
             icon: FiUsers,
-            title: "Respectful Technicians",
-            description: "Our Houston water damage contractors are certified, background-checked, and courteous professionals.",
+            title: "IICRC-Certified Experts",
+            description: "Our technicians are IICRC-certified, background-checked, and fully licensed to handle complex restoration projects.",
             glow: "shadow-emerald-500/20",
             iconColor: "text-emerald-400"
         },
         {
             icon: FiHome,
-            title: "Residential + Commercial",
-            description: "We serve both homeowners and businesses throughout the Houston area.",
+            title: "Residential & Commercial",
+            description: "We provide dedicated Residential Water Damage Restoration and full-scale Commercial Water Damage Restoration services.",
             glow: "shadow-purple-500/20",
             iconColor: "text-purple-400"
         },
         {
             icon: FiMessageSquare,
-            title: "Transparent Communication",
+            title: "Real-Time Updates",
             description: "Regular updates throughout the restoration process so you're never left wondering.",
             glow: "shadow-orange-500/20",
             iconColor: "text-orange-400"
@@ -59,10 +59,10 @@ export default function WhyChooseUs() {
                 {/* Header (Static Text, Inverted Colors for Dark Mode) */}
                 <div className="text-center mb-20">
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">
-                        Why Choose Us for Water Damage Restoration?
+                        Why Choose Us for Houston Water Damage Restoration?
                     </h2>
                     <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-                        When comparing Houston water damage companies, our commitment to quality, speed, and customer care sets us apart.
+                        When comparing Houston water damage companies, our 60-minute response time, IICRC-certification, and insurance expertise set us apart.
                     </p>
                 </div>
 

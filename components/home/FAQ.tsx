@@ -35,7 +35,7 @@ export default function FAQ() {
         {
             question: "What should I do immediately?",
             quickAnswer: "Ensure Safety & Stop Water",
-            answer: "First, ensure safety by avoiding electrical hazards and contaminated water. If possible, turn off the water source. Take photos for insurance documentation. Then call us immediately at (713) 555-0199.",
+            answer: "First, ensure safety by avoiding electrical hazards and contaminated water. If possible, turn off the water source. Take photos for insurance documentation. Then call us immediately at +1 (305) 399-8248.",
         },
         {
             question: "How long does restoration take?",

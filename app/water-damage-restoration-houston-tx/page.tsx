@@ -15,6 +15,7 @@ import RelatedServices from "@/components/services/RelatedServices";
 import { FiPhone, FiDroplet, FiWind, FiCheckCircle } from "react-icons/fi";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/water-damage-restoration-houston-tx" },
     title: "Houston Water Damage Restoration | Cleanup, Repair & Remediation",
     description: "Houston Water Damage Restoration services including water removal, cleanup, drying, and repair. Licensed Houston water damage company with 24/7 emergency response.",
     keywords: ["Houston Water Damage Restoration", "Houston water damage services", "Houston water damage cleanup", "Houston water damage repair", "Houston water damage remediation", "Houston water damage company"],
@@ -131,7 +132,7 @@ export default function WaterDamageRestorationPage() {
         "image": "https://houstonwaterdamgeservices.com/logo.png",
         "@id": "https://houstonwaterdamgeservices.com/water-damage-restoration-houston-tx",
         "url": "https://houstonwaterdamgeservices.com/water-damage-restoration-houston-tx",
-        "telephone": "(713) 555-0199",
+        "telephone": "+13053998248",
         "email": "help@houstonwaterdamgeservices.com",
         "address": {
             "@type": "PostalAddress",

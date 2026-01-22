@@ -1,0 +1,59 @@
+import type { Metadata } from "next";
+import Header from "@/components/home/Header";
+import Footer from "@/components/home/Footer";
+import Link from "next/link";
+import { FiMapPin, FiPhone } from "react-icons/fi";
+
+export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/service-areas/pasadena" },
+    title: "Pasadena Water Damage Restoration | Industrial & Commercial",
+    description: "Industrial-grade water damage cleanup for Pasadena, TX (77502). Serving refineries, warehouses, and residential properties with heavy-duty extraction.",
+};
+
+export default function PasadenaPage() {
+    return (
+        <>
+            <Header />
+            <main className="bg-white">
+                <section className="bg-slate-900 py-20 text-center text-white">
+                    <div className="max-w-4xl mx-auto px-4">
+                        <div className="inline-flex items-center gap-2 px-3 py-1 bg-orange-900/50 border border-orange-500/30 text-orange-300 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                            <FiMapPin /> Service Area: Pasadena
+                        </div>
+                        <h1 className="text-4xl md:text-6xl font-bold mb-6">
+                            Pasadena Water Damage Restoration
+                        </h1>
+                        <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                            Heavy-duty restoration for the industrial corridor. We have the equipment to handle large-scale water extraction in Pasadena.
+                        </p>
+                        <a href="tel:13053998248" className="inline-flex items-center justify-center px-8 py-3 text-lg font-bold text-white transition-all bg-orange-600 rounded-full hover:bg-orange-700">
+                            <FiPhone className="mr-2" /> Industrial Dispatch: Pasadena
+                        </a>
+                    </div>
+                </section>
+
+                <section className="py-16 px-4 max-w-5xl mx-auto">
+                    <div className="prose prose-lg max-w-none text-gray-600">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-4">Industrial & Residential Support</h2>
+                        <p>
+                            Whether it's a warehouse flood or a home pipe burst, our team is equipped. We specialize in <Link href="/commercial-water-damage-restoration-houston" className="text-orange-600 font-bold hover:underline">Commercial Restoration</Link> for the Southeast region.
+                        </p>
+
+                        <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 my-10">
+                            <h3 className="text-2xl font-bold text-gray-900 mb-4">Nearby Service Zones</h3>
+                            <div className="flex flex-wrap gap-4">
+                                <span className="flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 rounded-lg text-gray-700">
+                                    <FiMapPin /> Deer Park
+                                </span>
+                                <span className="flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 rounded-lg text-gray-700">
+                                    <FiMapPin /> La Porte
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <Footer />
+        </>
+    );
+}

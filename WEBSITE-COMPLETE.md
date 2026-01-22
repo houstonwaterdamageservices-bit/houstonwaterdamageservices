@@ -51,7 +51,7 @@ All pages are complete and ready to run. Just need to:
 4. Visit http://localhost:3000
 
 ## Before Going Live:
-- Update phone: (713) 555-0199
+- Update phone: +1 (305) 399-8248
 - Update email: help@houstonwaterdamgeservices.com
 - Replace placeholder reviews
 - Implement form backend

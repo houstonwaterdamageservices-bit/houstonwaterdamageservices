@@ -29,11 +29,11 @@ export default function ServiceHero({ h1, subheading, backgroundImage }: Service
                     {/* CTA Buttons */}
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
-                            href="tel:7135550199"
+                            href="tel:13053998248"
                             className="inline-flex items-center justify-center bg-accent-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
                         >
                             <FiPhone className="mr-2" />
-                            Call 24/7
+                            +1 (305) 399-8248
                         </a>
                         <button
                             onClick={scrollToEstimate}

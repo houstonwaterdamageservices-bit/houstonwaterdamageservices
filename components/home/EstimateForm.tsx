@@ -135,7 +135,7 @@ export default function EstimateForm() {
                                 onChange={handleChange}
                                 required
                                 className="w-full bg-slate-900/50 border border-blue-500/30 rounded-xl px-5 py-3.5 text-white placeholder-blue-300/50 focus:border-blue-400 focus:ring-2 focus:ring-blue-500/50 focus:outline-none transition-all hover:bg-slate-900/70"
-                                placeholder="(713) 555-0100"
+                                placeholder="+1 (305) 399-8248"
                             />
                         </div>
 

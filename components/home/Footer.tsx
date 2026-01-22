@@ -8,19 +8,22 @@ export default function Footer() {
     const currentYear = new Date().getFullYear();
 
     const services = [
-        { name: "Emergency Restoration", href: "/emergency-restoration-houston" },
-        { name: "Water Damage Restoration", href: "/water-damage-restoration-houston-tx" },
-        { name: "Fire Damage Restoration", href: "/fire-damage-restoration-houston" },
-        { name: "Mold Removal", href: "/mold-removal-houston" },
-        { name: "Sewage Cleanup", href: "/sewage-cleanup-houston" },
-        { name: "Storm Damage Restoration", href: "/storm-damage-restoration-houston" },
+        { name: "Commercial Restoration", href: "/commercial-water-damage-restoration-houston" },
+        { name: "Residential Restoration", href: "/residential-water-damage-restoration-houston" },
+        { name: "Fire Damage Restoration", href: "/fire-water-damage-restoration-houston" },
+        { name: "Mold Remediation", href: "/mold-remediation-removal-houston" },
+        { name: "Sewage Cleanup", href: "/sewage-backup-cleanup-houston" },
+        { name: "Storm & Flood Damage", href: "/storm-flood-damage-repair-houston" },
+        { name: "Downtown Service Area", href: "/service-areas/downtown-houston" },
+        { name: "Katy Service Area", href: "/service-areas/katy-restoration" },
     ];
 
     const quickLinks = [
         { name: "Home", href: "/" },
-        { name: "About Us", href: "/about" },
+        { name: "About Us", href: "/about/houston-restoration-experts" },
+        { name: "Our Process", href: "/water-damage-restoration-process" },
         { name: "Service Areas", href: "/service-areas" },
-        { name: "Reviews", href: "/reviews" },
+        { name: "Reviews", href: "/houston-water-damage-restoration-reviews" },
         { name: "Contact", href: "/contact" },
     ];
 
@@ -119,10 +122,10 @@ export default function Footer() {
                             <p className="text-xs text-slate-400 mb-6 uppercase tracking-wider">24/7 Live Dispatch</p>
 
                             <a
-                                href="tel:7135550199"
+                                href="tel:13053998248"
                                 className="block text-2xl font-bold text-white hover:text-blue-400 transition-colors mb-1"
                             >
-                                (713) 555-0199
+                                +1 (305) 399-8248
                             </a>
                             <a
                                 href="mailto:help@houstonwater.com"

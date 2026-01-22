@@ -13,7 +13,7 @@ export default function MobileStickyBar() {
         <div className="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white border-t-2 border-gray-200 shadow-2xl">
             <div className="grid grid-cols-2 gap-2 p-3">
                 <a
-                    href="tel:7135550199"
+                    href="tel:13053998248"
                     className="flex items-center justify-center bg-accent-600 text-white py-3 rounded-lg font-bold hover:bg-accent-700 transition-colors shadow-md"
                 >
                     <FiPhone className="mr-2" />

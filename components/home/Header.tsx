@@ -28,10 +28,10 @@ export default function Header() {
     const services = [
         { name: "Emergency Restoration", href: "/emergency-restoration-houston" },
         { name: "Water Damage Restoration", href: "/water-damage-restoration-houston-tx" },
-        { name: "Fire Damage Restoration", href: "/fire-damage-restoration-houston" },
-        { name: "Mold Removal", href: "/mold-removal-houston" },
-        { name: "Sewage Cleanup", href: "/sewage-cleanup-houston" },
-        { name: "Storm Damage Restoration", href: "/storm-damage-restoration-houston" },
+        { name: "Fire Damage Restoration", href: "/fire-water-damage-restoration-houston" },
+        { name: "Mold Removal", href: "/mold-remediation-removal-houston" },
+        { name: "Sewage Cleanup", href: "/sewage-backup-cleanup-houston" },
+        { name: "Storm Damage Restoration", href: "/storm-flood-damage-repair-houston" },
     ];
 
     return (
@@ -112,11 +112,11 @@ export default function Header() {
                     {/* Desktop CTAs */}
                     <div className="hidden lg:flex items-center space-x-4">
                         <a
-                            href="tel:7135550199"
+                            href="tel:13053998248"
                             className="flex items-center bg-accent-600 text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-accent-700 transition-colors shadow-md"
                         >
                             <FiPhone className="mr-2" />
-                            (713) 555-0199
+                            +1 (305) 399-8248
                         </a>
 
                         <button
@@ -197,11 +197,11 @@ export default function Header() {
                                 Contact
                             </Link>
                             <a
-                                href="tel:7135550199"
+                                href="tel:13053998248"
                                 className="flex items-center text-gray-700 hover:text-primary-600 transition-colors font-semibold pt-2 border-t border-gray-200"
                             >
                                 <FiPhone className="mr-2" />
-                                (713) 555-0199
+                                +1 (305) 399-8248
                             </a>
                         </nav>
                     </div>

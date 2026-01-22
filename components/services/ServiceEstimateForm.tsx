@@ -47,8 +47,8 @@ export default function ServiceEstimateForm({ serviceType }: ServiceEstimateForm
                     <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
                         Get a Free Estimate
                     </h2>
-                    <p className="text-xl text-blue-100">
-                        Fill out the form below and we'll contact you within 30 minutes
+                    <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+                        Fill out the form below or call us directly. We&apos;ll get back to you within 15 minutes.
                     </p>
                 </div>
 
@@ -91,7 +91,7 @@ export default function ServiceEstimateForm({ serviceType }: ServiceEstimateForm
                                 onChange={handleChange}
                                 required
                                 className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all"
-                                placeholder="(713) 555-0100"
+                                placeholder="+1 (305) 399-8248"
                             />
                         </div>
                     </div>

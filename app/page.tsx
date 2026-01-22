@@ -15,14 +15,14 @@ import Footer from "@/components/home/Footer";
 import MobileStickyBar from "@/components/home/MobileStickyBar";
 
 export const metadata: Metadata = {
-    title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
+    title: "Houston Water Damage Restoration | 24/7 Emergency Cleanup",
     description:
-        "Professional Houston water damage services available 24/7. Fast response for cleanup, repair & remediation. Licensed & insured. Call now.",
+        "Need immediate help? Our certified experts provide fast Houston water damage restoration. We arrive in 60 mins to extract water & prevent mold. Get a free inspection.",
 
     openGraph: {
-        title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
+        title: "Houston Water Damage Restoration | 24/7 Emergency Cleanup",
         description:
-            "Professional Houston water damage services available 24/7. Fast emergency response for cleanup, repair & remediation. Licensed & insured. Call now.",
+            "Need immediate help? Our certified experts provide fast Houston water damage restoration. We arrive in 60 mins to extract water & prevent mold. Get a free inspection.",
         type: "website",
         locale: "en_US",
         siteName: "Houston Water Damage Services",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Houston Water Damage Services | 24/7 Restoration & Cleanup",
+        title: "Houston Water Damage Restoration | 24/7 Emergency Cleanup",
         description:
-            "Professional Houston water damage services available 24/7. Fast response for cleanup, repair & remediation.",
+            "Need immediate help? Our certified experts provide fast Houston water damage restoration. We arrive in 60 mins to extract water & prevent mold. Get a free inspection.",
     },
     alternates: {
         canonical: "https://houstonwaterdamgeservices.com/",
@@ -55,7 +55,7 @@ export default function Home() {
         image: "https://houstonwaterdamgeservices.com/images/logo.png",
         "@id": "https://houstonwaterdamgeservices.com",
         url: "https://houstonwaterdamgeservices.com",
-        telephone: "(713) 555-0199",
+        telephone: "+13053998248",
         email: "help@houstonwaterdamgeservices.com",
         address: {
             "@type": "PostalAddress",

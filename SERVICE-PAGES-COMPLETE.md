@@ -75,7 +75,7 @@ Since PowerShell execution policy is blocking npm, you need to:
 ✅ Internal linking strategy implemented
 
 ## What Needs Updating (Before Going Live):
-- [ ] Replace phone: (713) 555-0199
+- [ ] Replace phone: +1 (305) 399-8248
 - [ ] Replace email: help@houstonwaterdamgeservices.com
 - [ ] Update JSON-LD with real business address
 - [ ] Replace placeholder reviews with real ones

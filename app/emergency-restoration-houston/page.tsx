@@ -15,6 +15,7 @@ import RelatedServices from "@/components/services/RelatedServices";
 import { FiPhone, FiSearch, FiTool, FiCheckCircle } from "react-icons/fi";
 
 export const metadata: Metadata = {
+    alternates: { canonical: "https://houstonwaterdamageservices.com/emergency-restoration-houston" },
     title: "Emergency Restoration Houston | 24/7 Rapid Response",
     description: "Emergency Restoration Houston provides 24/7 rapid response for water, fire, storm, and sewage emergencies. Licensed team ready to dispatch immediately.",
     keywords: ["Emergency Restoration Houston", "24/7 emergency restoration Houston", "emergency water damage Houston", "emergency flood cleanup Houston", "rapid response restoration Houston"],
@@ -132,7 +133,7 @@ export default function EmergencyRestorationPage() {
         "image": "https://houstonwaterdamgeservices.com/logo.png",
         "@id": "https://houstonwaterdamgeservices.com/emergency-restoration-houston",
         "url": "https://houstonwaterdamgeservices.com/emergency-restoration-houston",
-        "telephone": "(713) 555-0199",
+        "telephone": "+13053998248",
         "email": "help@houstonwaterdamgeservices.com",
         "address": {
             "@type": "PostalAddress",
